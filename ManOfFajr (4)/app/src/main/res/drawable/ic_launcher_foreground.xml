@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer gold ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#66D4AF37" />
+
+    <!-- Crescent Moon -->
+    <path
+        android:fillColor="#F2D06B"
+        android:pathData="M58,28 C48.5,28 41,35.5 41,45 C41,54.5 48.5,62 58,62 C52.5,60 49,53.5 49,45 C49,36.5 52.5,30 58,28 Z" />
+
+    <!-- Star -->
+    <path
+        android:fillColor="#F2D06B"
+        android:pathData="M62,36 L63.2,39.2 L66.6,39.4 L63.9,41.5 L64.8,44.8 L62,42.9 L59.2,44.8 L60.1,41.5 L57.4,39.4 L60.8,39.2 Z" />
+
+    <!-- Mosque Silhouette -->
+    <!-- Central Dome -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M42,66 C42,57 47,52 54,52 C61,52 66,57 66,66 Z" />
+    <!-- Dome Spire -->
+    <path
+        android:fillColor="#F2D06B"
+        android:pathData="M53.3,47 L54.7,47 L54.7,52.5 L53.3,52.5 Z" />
+    <!-- Left Minaret -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M33,48 L36.5,48 L36.5,76 L33,76 Z" />
+    <path
+        android:fillColor="#F2D06B"
+        android:pathData="M34.75,43 L37,48 L32.5,48 Z" />
+    <!-- Right Minaret -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M71.5,48 L75,48 L75,76 L71.5,76 Z" />
+    <path
+        android:fillColor="#F2D06B"
+        android:pathData="M73.25,43 L75.5,48 L71,48 Z" />
+    <!-- Mosque Base -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M38,66 L70,66 L70,76 L38,76 Z" />
+    <!-- Arch Doorway -->
+    <path
+        android:fillColor="#0B162C"
+        android:pathData="M50,76 L50,70 C50,67.5 52,66 54,66 C56,66 58,67.5 58,70 L58,76 Z" />
+</vector>

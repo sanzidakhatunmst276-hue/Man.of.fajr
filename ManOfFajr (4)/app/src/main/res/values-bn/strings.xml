@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAN OF FAJR</string>
+    <string name="app_subtitle">স্মার্ট নামাজের রিমাইন্ডার</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_checklist">চেকলিস্ট</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_about">সম্পর্কে</string>
+
+    <!-- Location & Permissions -->
+    <string name="location_permission_title">লোকেশন অনুমতি</string>
+    <string name="location_permission_message">আপনার এলাকার সঠিক নামাজের সময় হিসাব করতে MAN OF FAJR আপনার জিপিএস লোকেশন ব্যবহার করে। অনুমতি না দিলে স্বয়ংক্রিয়ভাবে চাঁপাইনবাবগঞ্জ, বাংলাদেশ অথবা আপনার পছন্দের শহর ব্যবহৃত হবে।</string>
+    <string name="notification_permission_title">নামাজের রিমাইন্ডার নোটিফিকেশন</string>
+    <string name="notification_permission_message">প্রতিটি নামাজের ১০ মিনিট আগে এবং ঠিক ওয়াক্ত শুরু হলে রিমাইন্ডার পেতে নোটিফিকেশন অনুমতি দিন।</string>
+    <string name="grant_permission">অনুমতি দিন</string>
+    <string name="use_default_city">চাঁপাইনবাবগঞ্জ ব্যবহার করুন</string>
+    <string name="dismiss">পরে</string>
+    <string name="detecting_gps">জিপিএস খোঁজা হচ্ছে…</string>
+    <string name="refresh_gps">জিপিএস আপডেট</string>
+    <string name="select_city">শহর নির্বাচন</string>
+
+    <!-- Home Dashboard -->
+    <string name="next_prayer">পরবর্তী ওয়াক্ত</string>
+    <string name="current_prayer">চলমান ওয়াক্ত</string>
+    <string name="countdown_remaining">বাকি সময়</string>
+    <string name="sunrise_label">সূর্যোদয়</string>
+    <string name="todays_prayers">আজকের নামাজের সময়সূচি</string>
+    <string name="calculation_method_label">হিসাব পদ্ধতি</string>
+    <string name="offline_cache_badge">অফলাইন প্রস্তুত</string>
+
+    <!-- Prayer Names -->
+    <string name="prayer_fajr">ফজর</string>
+    <string name="prayer_dhuhr">যোহর</string>
+    <string name="prayer_asr">আসর</string>
+    <string name="prayer_maghrib">মাগরিব</string>
+    <string name="prayer_isha">ইশা</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">নামাজের সময় রিমাইন্ডার</string>
+    <string name="notif_channel_desc">নামাজের ১০ মিনিট আগে এবং ওয়াক্ত শুরু হলে নোটিফিকেশন</string>
+    <string name="notif_pre_title">%1$s-এর আর ১০ মিনিট বাকি</string>
+    <string name="notif_pre_body">%1$s-এর নামাজের প্রস্তুতি নিন (%2$s)। স্থান: %3$s</string>
+    <string name="notif_exact_title">%1$s-এর ওয়াক্ত হয়েছে</string>
+    <string name="notif_exact_body">%3$s-এ %1$s-এর নামাজের সময় শুরু হয়েছে (%2$s)।</string>
+
+    <!-- Checklist -->
+    <string name="checklist_title">দৈনিক নামাজের চেকলিস্ট</string>
+    <string name="checklist_subtitle">আজকের ৫ ওয়াক্ত নামাজ আদায়ের হিসাব রাখুন</string>
+    <string name="checklist_completed_format">৫ ওয়াক্তের মধ্যে %1$d ওয়াক্ত আদায় হয়েছে</string>
+    <string name="checklist_reset_today">আজকের হিসাব রিসেট</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস ও রিমাইন্ডার</string>
+    <string name="section_prayer_reminders">নামাজের রিমাইন্ডার</string>
+    <string name="pre_reminder_toggle">১০ মিনিট আগে রিমাইন্ডার</string>
+    <string name="at_time_reminder_toggle">ওয়াক্ত শুরুতে রিমাইন্ডার</string>
+    <string name="sound_toggle">নোটিফিকেশন সাউন্ড</string>
+    <string name="vibration_toggle">ভাইব্রেশন</string>
+    <string name="section_location_calc">লোকেশন ও হিসাব পদ্ধতি</string>
+    <string name="use_gps_toggle">স্বয়ংক্রিয় জিপিএস ব্যবহার</string>
+    <string name="manual_city_label">শহর নির্বাচন করুন</string>
+    <string name="calc_method_label">হিসাব পদ্ধতি</string>
+    <string name="madhab_label">আসর মাজহাব (ফিকহ)</string>
+    <string name="timezone_label">টাইমজোন</string>
+    <string name="section_appearance">ভাষা ও থিম</string>
+    <string name="language_label">অ্যাপের ভাষা</string>
+    <string name="theme_label">ডার্ক ইসলামিক নেভি থিম</string>
+    <string name="section_reliability">অ্যালার্ম ও ব্যাটারি অপ্টিমাইজেশন</string>
+    <string name="exact_alarm_granted">সঠিক অ্যালার্ম অনুমতি: সক্রিয়</string>
+    <string name="exact_alarm_fallback">সঠিক অ্যালার্ম অনুমতি নেই (সেটিংস থেকে অনুমতি দিন)</string>
+    <string name="open_exact_alarm_settings">অ্যালার্ম সেটিংস খুলুন</string>
+    <string name="battery_optimization_info">অনেক অ্যান্ড্রয়েড ফোনে ব্যাটারি সেভার ব্যাকগ্রাউন্ড রিমাইন্ডার দেরি করে। সময়মতো নোটিফিকেশন পেতে MAN OF FAJR-এর জন্য ব্যাটারি অপ্টিমাইজেশন বন্ধ রাখুন।</string>
+    <string name="open_battery_settings">ব্যাটারি সেটিংস খুলুন</string>
+
+    <!-- About & Privacy -->
+    <string name="about_title">MAN OF FAJR সম্পর্কে</string>
+    <string name="privacy_title">প্রাইভেসি পলিসি</string>
+</resources>

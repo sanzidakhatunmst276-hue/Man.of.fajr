@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_deep">#071022</color>
+    <color name="navy_surface">#0F2143</color>
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_light">#F2D06B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

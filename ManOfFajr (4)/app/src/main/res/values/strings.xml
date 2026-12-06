@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAN OF FAJR</string>
+    <string name="app_subtitle">Smart Prayer Reminder</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_checklist">Checklist</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Location & Permissions -->
+    <string name="location_permission_title">Location Access</string>
+    <string name="location_permission_message">MAN OF FAJR uses your GPS location to calculate accurate local prayer times automatically. If you prefer not to share GPS, the app defaults to Chapai Nawabganj, Bangladesh or any city you choose.</string>
+    <string name="notification_permission_title">Prayer Reminder Notifications</string>
+    <string name="notification_permission_message">Allow notifications so MAN OF FAJR can remind you 10 minutes before each prayer and right at the start of prayer time.</string>
+    <string name="grant_permission">Allow</string>
+    <string name="use_default_city">Use Chapai Nawabganj</string>
+    <string name="dismiss">Later</string>
+    <string name="detecting_gps">Detecting GPS…</string>
+    <string name="refresh_gps">Update GPS</string>
+    <string name="select_city">Select City</string>
+
+    <!-- Home Dashboard -->
+    <string name="next_prayer">Next Prayer</string>
+    <string name="current_prayer">Current Prayer</string>
+    <string name="countdown_remaining">Remaining</string>
+    <string name="sunrise_label">Sunrise</string>
+    <string name="todays_prayers">Today\'s Prayer Times</string>
+    <string name="calculation_method_label">Method</string>
+    <string name="offline_cache_badge">Offline Ready</string>
+
+    <!-- Prayer Names -->
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Prayer Time Reminders</string>
+    <string name="notif_channel_desc">Alerts 10 minutes before prayer and at exact prayer time</string>
+    <string name="notif_pre_title">%1$s in 10 minutes</string>
+    <string name="notif_pre_body">Prepare for %1$s prayer (%2$s). %3$s</string>
+    <string name="notif_exact_title">It is time for %1$s</string>
+    <string name="notif_exact_body">%1$s prayer has started at %2$s in %3$s.</string>
+
+    <!-- Checklist -->
+    <string name="checklist_title">Daily Prayer Checklist</string>
+    <string name="checklist_subtitle">Track your 5 daily prayers for today</string>
+    <string name="checklist_completed_format">%1$d of 5 prayers completed</string>
+    <string name="checklist_reset_today">Reset Today</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; Reminders</string>
+    <string name="section_prayer_reminders">Prayer Reminders</string>
+    <string name="pre_reminder_toggle">10-Minute Pre-Reminder</string>
+    <string name="at_time_reminder_toggle">Reminder at Prayer Time</string>
+    <string name="sound_toggle">Notification Sound</string>
+    <string name="vibration_toggle">Vibration</string>
+    <string name="section_location_calc">Location &amp; Calculation</string>
+    <string name="use_gps_toggle">Use Automatic GPS</string>
+    <string name="manual_city_label">Manual City</string>
+    <string name="calc_method_label">Calculation Method</string>
+    <string name="madhab_label">Asr Juristic Method</string>
+    <string name="timezone_label">Timezone</string>
+    <string name="section_appearance">Language &amp; Appearance</string>
+    <string name="language_label">App Language</string>
+    <string name="theme_label">Dark Islamic Navy Theme</string>
+    <string name="section_reliability">Alarm &amp; Battery Reliability</string>
+    <string name="exact_alarm_granted">Exact Alarms: Active</string>
+    <string name="exact_alarm_fallback">Exact Alarms: Inexact Fallback (Grant in Settings for exact minute alerts)</string>
+    <string name="open_exact_alarm_settings">Open Exact Alarm Settings</string>
+    <string name="battery_optimization_info">Some Android devices delay background alarms to save battery. Disable battery optimization for MAN OF FAJR to ensure timely reminders.</string>
+    <string name="open_battery_settings">Battery Optimization Settings</string>
+
+    <!-- About & Privacy -->
+    <string name="about_title">About MAN OF FAJR</string>
+    <string name="privacy_title">Privacy Policy</string>
+</resources>
